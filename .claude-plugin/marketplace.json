@@ -1,0 +1,17 @@
+{
+  "name": "persona-interview",
+  "owner": {
+    "name": "persona-interview"
+  },
+  "metadata": {
+    "description": "한국인 합성 페르소나로 서비스 아이디어를 가상 인터뷰하는 Claude Code 플러그인",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "persona-interview",
+      "source": "./plugins/persona-interview",
+      "description": "NVIDIA Nemotron-Personas-Korea 100만 명에서 대상층에 맞는 페르소나를 뽑아 가상 고객 인터뷰를 하고, 판정과 근거를 담은 보고서를 만듭니다."
+    }
+  ]
+}

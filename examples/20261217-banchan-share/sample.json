@@ -1,0 +1,78 @@
+{
+ "dataset": "nvidia/Nemotron-Personas-Korea",
+ "license": "CC BY 4.0",
+ "spec": {
+  "provinces": [
+   "서울"
+  ],
+  "age_min": 25,
+  "age_max": 39,
+  "family_type": [
+   "혼자 거주"
+  ],
+  "exclude_occupation": [
+   "무직"
+  ]
+ },
+ "resolved": {
+  "provinces": [
+   "서울"
+  ],
+  "age_min": 25,
+  "age_max": 39,
+  "family_type": [
+   "혼자 거주"
+  ],
+  "exclude_occupation": [
+   "무직"
+  ]
+ },
+ "where": "(\"province\" = '서울') AND \"age\" >= 25 AND \"age\" <= 39 AND (\"family_type\" = '혼자 거주') AND \"occupation\" <> '무직'",
+ "total_matched": 8744,
+ "pool": 40,
+ "n": 5,
+ "seed": 788991,
+ "fetched_at": "2026-12-17 09:40:38",
+ "personas": [
+  {
+   "id": "1372887a",
+   "name": "이기태",
+   "sex": "남자",
+   "age": 32,
+   "district": "서울-성동구",
+   "occupation": "관리 비서"
+  },
+  {
+   "id": "fb0f9da8",
+   "name": "김지원",
+   "sex": "여자",
+   "age": 26,
+   "district": "서울-영등포구",
+   "occupation": "음식 서비스 종사원"
+  },
+  {
+   "id": "1c5512f1",
+   "name": "김진우",
+   "sex": "남자",
+   "age": 28,
+   "district": "서울-관악구",
+   "occupation": "데이터 분석가"
+  },
+  {
+   "id": "a1abf60a",
+   "name": "윤혜영",
+   "sex": "여자",
+   "age": 35,
+   "district": "서울-강동구",
+   "occupation": "웹 프로그래머"
+  },
+  {
+   "id": "95d8afa8",
+   "name": "장희원",
+   "sex": "남자",
+   "age": 34,
+   "district": "서울-강서구",
+   "occupation": "그 외 기계공학 기술자 및 연구원"
+  }
+ ]
+}
