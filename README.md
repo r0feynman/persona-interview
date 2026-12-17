@@ -26,7 +26,7 @@ Claude Code에서 다음 두 줄을 차례로 입력합니다.
 /plugin install persona-interview@persona-interview
 ```
 
-저장소가 비공개라서, 저장소에 초대받고 초대를 수락한 팀원만 설치할 수 있습니다. 설치하는 컴퓨터의 git이 GitHub에 로그인되어 있어야 합니다(`gh auth login`이나 GitHub Desktop 로그인). 내려받은 폴더에서 바로 설치하려면 첫 줄 대신 `/plugin marketplace add /폴더/경로/persona-interview`를 씁니다. 설치한 뒤에는 Claude Code를 다시 시작합니다.
+내려받은 폴더에서 바로 설치하려면 첫 줄 대신 `/plugin marketplace add /폴더/경로/persona-interview`를 씁니다. 설치한 뒤에는 Claude Code를 다시 시작합니다.
 
 ## 쓰는 법
 
